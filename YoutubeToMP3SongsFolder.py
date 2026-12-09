@@ -43,4 +43,3 @@ while newSong:
     print(f"\nDownloading {"mp3".upper()}")
 
     download_youtube(url, "mp3")
-    newSong = False
