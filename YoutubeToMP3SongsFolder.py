@@ -36,6 +36,7 @@ def download_youtube(video_url, download_type):
                 fileList.append(os.path.basename(file))
             fileList.append(songAdd)
             json.dump(fileList, songJson, indent=2)
+    songNum += 1
 
 while newSong:
     url = input("Enter YouTube URL: ").strip()
